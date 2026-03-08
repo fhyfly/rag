@@ -1,0 +1,36 @@
+# LangChain 1.x 版本依赖
+# 你当前环境已安装：langchain 1.2.10, langchain-core 1.2.16
+
+langchain>=1.0.0
+langchain-core>=1.0.0
+langchain-community>=0.3.0
+langchain-openai>=0.2.0
+langchain-text-splitters>=0.3.0
+langchain-chroma>=0.1.0
+
+# Ollama 集成（本地嵌入模型和 LLM）
+langchain-ollama>=0.1.0
+
+# 向量存储
+chromadb>=0.4.22
+
+# 文档处理
+pypdf>=4.0.0
+python-multipart>=0.0.6
+
+# Markdown 支持
+markdown>=3.5.0
+
+# Word 文档支持
+python-docx>=1.1.0
+
+# HTML 支持
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# 环境变量管理
+python-dotenv>=1.0.0
+
+# 其他工具
+numpy>=1.24.0
+tiktoken>=0.5.0
